@@ -1,0 +1,109 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    /*background: linear-gradient(135deg, #F5276C, #27F5B0);*/
+	background: white;
+    margin: 0;
+    padding: 0;
+    /*color: #57F527;*/
+color: black;
+}
+
+header {
+   /* background: linear-gradient(#57F527, #F527BE, #e0c3fc);*/
+background: #051075;
+    /*color: #57F527;*/
+color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 26px;
+    font-weight: 600;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+a {
+    text-decoration: none;
+    color: #F5B027;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+a:hover {
+    color: #F5B027;
+}
+
+/* ===== BOTONES ===== */
+button,
+input[type=submit],
+/*input[name="reservar"],*/
+.btn {
+    background-color: #3444d9;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold; /* Letras en negrita */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+
+/* ===== EFECTO HOVER (resaltado verde) ===== */
+button,
+input[type=submit]
+/*input[name="reservar"]:hover*/,
+.btn: hover {
+    background-color: #1928b3; 
+    /*color: black;*/ /* Texto oscuro para contraste */
+    transform: scale(1.05);
+}
+
+input, select {
+    padding: 8px;
+    margin: 8px 0;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #8ec5fc;
+    color: white;
+}
+
+/* ===== MENÚ DE BOTONES ===== */
+.botones-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+footer{
+margin-top: 30px;
+text-align: center;
+}
