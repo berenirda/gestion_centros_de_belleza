@@ -1,5 +1,5 @@
 <?php
-include("conexion.php");
+include("../BaseDeDatos/conexion.php");
 error_reporting(E_ALL & ~E_NOTICE);
 ?>
 
@@ -8,7 +8,7 @@ error_reporting(E_ALL & ~E_NOTICE);
 <head>
     <meta charset="UTF-8">
     <title>Clientes - Gestión de Centros de Belleza</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../Estilos/style.css">
 </head>
 <body>
     <header>
@@ -45,6 +45,9 @@ error_reporting(E_ALL & ~E_NOTICE);
             }
             ?>
         </table>
+        
+        <a href="add_cliente.php">+ Registrar clientes</a>
+        <a href="../index.php">⬅ Volver al inicio</a>
     </main>
 
     <footer>

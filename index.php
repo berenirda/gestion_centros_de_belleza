@@ -93,43 +93,43 @@ footer {
         Inicio
     </a>
 
-    <a href="reservaciones1.php" class="card-btn">
+    <a href="Reservaciones/reservaciones.php" class="card-btn">
         <i class="bi bi-calendar-heart-fill"></i>
         Reservaciones
     </a>
 
-    <a href="pagos.php" class="card-btn">
+    <a href="Pagos/pagos.php" class="card-btn">
         <i class="bi bi-credit-card-2-front-fill"></i>
         Pagos
     </a>
 
-    <a href="historial.php" class="card-btn">
+    <a href="Historial/historial.php"   class="card-btn">
         <i class="bi bi-clock-history"></i>
         Historial
     </a>
 
-    <a href="servicios.php" class="card-btn">
+    <a href="Clientes/servicios.php" class="card-btn">
         <i class="bi bi-scissors"></i>
         Servicios
     </a>
 
-    <a href="clientes.php" class="card-btn">
+    <a href="Clientes/clientes.php" class="card-btn">
         <i class="bi bi-people-fill"></i>
         Clientes
     </a>
 
-    <a href="add_cliente.php" class="card-btn">
+    <a href="Clientes/add_cliente.php" class="card-btn">
         <i class="bi bi-person-plus-fill"></i>
         + Nuevo Cliente
     </a>
 
     <?php if ($usuario): ?>
-        <a href="logout.php" class="card-btn">
+        <a href="Ingresar/logout.php" class="card-btn">
             <i class="bi bi-box-arrow-right"></i>
             Cerrar Sesión
         </a>
     <?php else: ?>
-        <a href="login.php" class="card-btn">
+        <a href="Ingresar/login.php" class="card-btn">
             <i class="bi bi-box-arrow-in-right"></i>
             Iniciar Sesión
         </a>
@@ -146,7 +146,7 @@ footer {
 
 <footer>
     <!-- <p>2025 Plataforma de Gestión de Centros de Belleza</p> -->
-	<p>Created by cccccc ccccccc ccccccc - 2025<br>
+	<p>Created by Berenirda Ruiz y Sterlin Lara - 2025<br>
 Todos los derechos reservados &copy;</p>
 </footer>
 

@@ -1,10 +1,10 @@
 <?php
 session_start();
 if (!isset($_SESSION['usuario'])) {
-    header("Location: login.php");
+    header("Location: ../Ingresar/login.php");
     exit();
 }
-include("conexion.php");
+include("../BaseDeDatos/conexion.php");
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -14,7 +14,7 @@ include("conexion.php");
 
 <!-- Bootstrap -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../Estilos/style.css">
 
 </head>
 <body>
@@ -64,7 +64,7 @@ include("conexion.php");
         <p>Tu cita se ha registrado con éxito en el sistema.</p>
       </div>
       <div class="modal-footer justify-content-center">
-        <a href="reservaciones1.php" class="btn btn-outline-success">➕ Crear otra cita</a>
+        <a href="../Estilos/reservaciones1.php" class="btn btn-outline-success">➕ Crear otra cita</a>
         <a href="index.php" class="btn btn-success">🏠 Ir al menú de inicio</a>
       </div>
     </div>

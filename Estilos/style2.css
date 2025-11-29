@@ -1,0 +1,47 @@
+/* === HEADER === */
+header {
+    background: #051075;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 26px;
+    font-weight: 600;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+/* === TABLA === */
+.table thead {
+    background: #051075 !important;
+    color: #ffffff !important;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(5, 16, 117, 0.08);
+}
+
+.table td, 
+.table th {
+    vertical-align: middle;
+}
+
+/* === BOTONES === */
+.btn-primary {
+    background-color: #051075 !important;
+    border-color: #051075 !important;
+}
+
+.btn-primary:hover {
+    background-color: #02084a !important;
+}
+
+/* === BODY === */
+body {
+    background: #f7f7fb;
+}
+
+/* === CARD TITLES / ENCABEZADOS === */
+.card h4 {
+    color: #051075;
+    font-weight: 700;
+}

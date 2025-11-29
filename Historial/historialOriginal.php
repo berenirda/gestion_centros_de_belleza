@@ -1,19 +1,19 @@
 <?php
 session_start();
 if (!isset($_SESSION['usuario'])) {
-    header("Location: login.php");
+    header("Location: ../Ingresar/login.php");
     exit();
 }
 ?>
 
 
-<?php include("conexion.php"); ?>
+<?php include("../BaseDeDatos/conexion.php"); ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <title>Historial General</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../Estilos/style.css">
 </head>
 <body>
 <header>📋 Historial General - Gestión de Centros de Belleza</header>
@@ -84,7 +84,7 @@ if (!isset($_SESSION['usuario'])) {
         ?>
     </table>
 
-    <a href="index.php">⬅ Volver al inicio</a>
+    <a href="../index.php">⬅ Volver al inicio</a>
 </div>
 </body>
 </html>

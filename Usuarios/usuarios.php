@@ -1,20 +1,19 @@
 <?php
 session_start();
-include("conexion.php");
+include("../BaseDeDatos/conexion.php");
 
-// Verificar si el usuario ha iniciado sesión
+
 if (!isset($_SESSION['usuario'])) {
-    header("Location: login.php");
+    header("Location: ../Ingresar/login.php");
     exit();
 }
 
-// Solo el administrador puede acceder
 if ($_SESSION['rol'] != 'administrador') {
     echo "<h2 style='color:red; text-align:center;'>🚫 Acceso denegado. Solo el administrador puede gestionar usuarios.</h2>";
     exit();
 }
 
-// Agregar nuevo usuario
+
 if (isset($_POST['agregar'])) {
     $nombre = $_POST['nombre_usuario'];
     $clave = md5($_POST['contrasena']);
@@ -28,7 +27,7 @@ if (isset($_POST['agregar'])) {
     }
 }
 
-// Eliminar usuario
+
 if (isset($_GET['eliminar'])) {
     $id = $_GET['eliminar'];
     $sql = "DELETE FROM usuarios WHERE id=$id";
@@ -39,7 +38,7 @@ if (isset($_GET['eliminar'])) {
     }
 }
 
-// Obtener lista de usuarios
+
 $result = $conn->query("SELECT * FROM usuarios");
 ?>
 <!DOCTYPE html>

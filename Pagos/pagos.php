@@ -1,19 +1,19 @@
 <?php
 session_start();
 if (!isset($_SESSION['usuario'])) {
-    header("Location: login.php");
+    header("Location: ../Ingresar/login.php");
     exit();
 }
 ?>
 
 
-<?php include("conexion.php"); ?>
+<?php include("../BaseDeDatos/conexion.php"); ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <title>Pagos</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../Estilos/style.css">
 </head>
 <body>
 <header>Gestión de Pagos</header>
@@ -30,8 +30,26 @@ if (!isset($_SESSION['usuario'])) {
         ?>
     </select>
 
-    <label>Monto:</label>
-    <input type="number" step="0.01" name="monto" required>
+   <label>Servicio:</label>
+<select name="servicio_id" id="servicioSelect" required>
+    <option value="">Seleccionar...</option>
+
+    <?php
+    $sql = "SELECT * FROM servicios ORDER BY tipo, nombre_servicio";
+    $resultado = $conn->query($sql);
+
+    if ($resultado->num_rows > 0) {
+        while ($fila = $resultado->fetch_assoc()) {
+
+            
+            echo "<option value='{$fila['id']}' data-precio='{$fila['precio']}'>
+                    {$fila['nombre_servicio']} - RD$ " . number_format($fila['precio'], 2) . "
+                  </option>";
+        }
+    }
+    ?>
+</select>
+
 
     <label>Método de pago:</label>
     <select name="metodo_pago" required>
@@ -43,7 +61,7 @@ if (!isset($_SESSION['usuario'])) {
     <input type="submit" value="Registrar Pago">
 </form>
 
-<a href="index.php">⬅ Volver al inicio</a>
+<a href="../index.php">⬅ Volver al inicio</a>
 </div>
 </body>
 </html>

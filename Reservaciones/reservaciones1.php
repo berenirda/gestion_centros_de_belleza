@@ -4,18 +4,17 @@ if (!isset($_SESSION['usuario'])) {
     header("Location: login.php");
     exit();
 }
+include("BaseDeDatos/conexion.php");
 ?>
-
-
-<?php include("conexion.php"); ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <title>Reservaciones</title>
-<link rel="stylesheet" href="style.css">
 
-
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="Estilos/style.css">
 
 </head>
 <body>
@@ -48,10 +47,32 @@ if (!isset($_SESSION['usuario'])) {
     <input type="date" name="fecha" required>
     <label>Hora:</label>
     <input type="time" name="hora" required>
-    <input type="submit" name="reservar" value="Reservar">
+    <input type="submit" name="reservar" value="Reservar" class="btn btn-primary mt-2">
 </form>
 
-<a href="index.php">⬅ Volver al inicio</a>
+<a href="index.php" class="btn btn-link mt-3">⬅ Volver al inicio</a>
+</div>
+
+<!-- Modal de confirmación -->
+<div class="modal fade" id="modalConfirmacion" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title w-100" id="modalLabel">✅ Cita reservada correctamente</h5>
+      </div>
+      <div class="modal-body">
+        <p>Tu cita se ha registrado con éxito en el sistema.</p>
+      </div>
+      <div class="modal-footer justify-content-center">
+        <a href="reservaciones1.php" class="btn btn-outline-success">➕ Crear otra cita</a>
+        <a href="index.php" class="btn btn-success">🏠 Ir al menú de inicio</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <?php
 if (isset($_POST['reservar'])) {
@@ -62,15 +83,16 @@ if (isset($_POST['reservar'])) {
 
     $sql = "INSERT INTO reservaciones (cliente_id, servicio_id, fecha, hora) 
             VALUES ('$cliente', '$servicio', '$fecha', '$hora')";
+
     if ($conn->query($sql)) {
-        echo "<p>✅ Cita reservada correctamente.</p>";
+        echo "<script>
+                var modal = new bootstrap.Modal(document.getElementById('modalConfirmacion'));
+                modal.show();
+              </script>";
     } else {
-        echo "<p>Error: ".$conn->error."</p>";
+        echo "<div class='alert alert-danger mt-3 text-center'>Error: " . $conn->error . "</div>";
     }
 }
 ?>
-</div>
 </body>
 </html>
-
-

@@ -1,6 +1,6 @@
 <?php
 session_start();
-include("conexion.php");
+include("../BaseDeDatos/conexion.php");
 
 if (isset($_POST['entrar'])) {
     $nombre_usuario = $_POST['nombre_usuario'];
@@ -13,7 +13,7 @@ if (isset($_POST['entrar'])) {
         $usuario = $result->fetch_assoc();
         $_SESSION['usuario'] = $usuario['nombre_usuario'];
         $_SESSION['rol'] = $usuario['rol'];
-        header("Location: index.php");
+        header("Location: ../index.php");
     } else {
         $error = "⚠️ Usuario o contraseña incorrectos";
     }
@@ -24,7 +24,7 @@ if (isset($_POST['entrar'])) {
 <head>
 <meta charset="UTF-8">
 <title>Iniciar Sesión</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../Estilos/style.css">
 </head>
 <body>
 <header>🔐 Ingreso al Sistema</header>
