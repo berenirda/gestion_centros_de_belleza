@@ -145,12 +145,12 @@ footer {
 </main>-->
 
 <footer>
-    <!-- <p>2025 Plataforma de Gestión de Centros de Belleza</p> -->
+    
 	<p>Created by Berenirda Ruiz y Sterlin Lara - 2025<br>
 Todos los derechos reservados &copy;</p>
 </footer>
 
-<!-- Bootstrap JS -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

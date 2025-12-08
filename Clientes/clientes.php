@@ -6,21 +6,13 @@
     <meta charset="UTF-8">
     <title>Clientes - Gestión de Centros de Belleza</title>
 
-    <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- DataTables Bootstrap 5 -->
     <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css">
-
-    <!-- Iconos opcionales -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-
-    <!-- NUEVA HOJA DE ESTILOS -->
     <link rel="stylesheet" href="../Estilos/style2.css">
+
 </head>
-
 <body>
-
 <header>
     <h1 class="text-center">🧾 Lista de Clientes Registrados 💖</h1>
 </header>
@@ -67,7 +59,7 @@
                 </table>
             </div>
 
-            <div class="mt-4 d-flex gap-3">
+            <div class="mt-3 d-flex gap-3">
                 <a href="add_cliente.php" class="btn btn-primary">
                     <i class="bi bi-person-plus"></i> Registrar Cliente
                 </a>
@@ -75,6 +67,9 @@
                 <a href="../index.php" class="btn btn-outline-secondary">
                     <i class="bi bi-arrow-left"></i> Volver al inicio
                 </a>
+                 <a href="../Historial/historial.php#tablaClientes" class="btn btn-outline-secondary">
+                    <i class="bi bi-arrow-left"> </i> 📋 Ver historial de clientes </a>
+                
             </div>
         </div>
     </div>

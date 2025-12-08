@@ -30,7 +30,7 @@ include("../BaseDeDatos/conexion.php");
     <label>Email:</label>
     <input type="email" name="email" required>
 
-    <!-- ESTE name ES NECESARIO -->
+    
     <input type="submit" name="guardar" value="Guardar Cliente">
 </form>
 

@@ -41,10 +41,10 @@ a:hover {
     color: #F5B027;
 }
 
-/* ===== BOTONES ===== */
+
 button,
 input[type=submit],
-/*input[name="reservar"],*/
+
 .btn {
     background-color: #3444d9;
     border: none;
@@ -53,19 +53,19 @@ input[type=submit],
     border-radius: 8px;
     cursor: pointer;
     font-size: 16px;
-    font-weight: bold; /* Letras en negrita */
+    font-weight: bold; 
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 
 
-/* ===== EFECTO HOVER (resaltado verde) ===== */
+
 button,
 input[type=submit]
-/*input[name="reservar"]:hover*/,
+
 .btn: hover {
     background-color: #1928b3; 
-    /*color: black;*/ /* Texto oscuro para contraste */
+    
     transform: scale(1.05);
 }
 
@@ -94,7 +94,7 @@ th {
     color: white;
 }
 
-/* ===== MENÚ DE BOTONES ===== */
+
 .botones-menu {
     display: flex;
     flex-wrap: wrap;

@@ -12,7 +12,7 @@ include("../BaseDeDatos/conexion.php");
 <meta charset="UTF-8">
 <title>Reservaciones</title>
 
-<!-- Bootstrap -->
+
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="stylesheet" href="../Estilos/style.css">
 
@@ -53,7 +53,7 @@ include("../BaseDeDatos/conexion.php");
 <a href="index.php" class="btn btn-link mt-3">⬅ Volver al inicio</a>
 </div>
 
-<!-- Modal de confirmación -->
+
 <div class="modal fade" id="modalConfirmacion" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content text-center">
